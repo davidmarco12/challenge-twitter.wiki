@@ -1,3 +1,4 @@
+# Clean Architecture
 Para esta solucion crear una aplicacion de microservicio seria bastante complejo por falta de recursos, por ende voy a implementar un monolito con una estructura de Clean Architecture y algunos patrones conocidos como CQRS para la separacion de responsabilidades y tener un codigo mas limpio.
 
 Estructura de Clean Architecture
