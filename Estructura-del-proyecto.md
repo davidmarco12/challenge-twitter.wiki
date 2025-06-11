@@ -20,4 +20,7 @@ Las queries son aquellas accionas que consultan el estado del sistema, Ej: Consu
 - Result
 - Mediator
 
+# Algunas consideraciones
+Como dije inicialmente se redujo mucho lo que es la solucion real con la aplicacion, tal como la implementacion de un BUS que podría llegar a ser como RabbitMQ o Azure Service Bus o hasta SQS.
+También la implementación de Redis, que en este caso se utilizo Cache In Memomy para facilitar el desarrollo que corre en una sola instancia, y no multiple como se debería hacer.
 
