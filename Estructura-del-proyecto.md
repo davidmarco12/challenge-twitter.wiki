@@ -5,7 +5,19 @@ Estructura de Clean Architecture
 ![imagen](https://github.com/user-attachments/assets/2a403a6e-5bc2-4a8a-a667-29ed73e37e6e)
 
 - Domain - Entidades de negocio, Interfaces 
-- Application - Logica de Aplicacion, Casos de usos( Features )
+- Application - Logica de Aplicacion, Casos de usos ( Features )
 - Infrastructure - Servicios Externos
 - WebAPI / Presentacion - Controllers
+
+# CQRS
+Voy a utilizar CQRS (Command Query Responsibility Segregation) en el proyecto a modo de separar responsabilidades.
+Los comandos son aquellas acciones que causan un cambio en el sistema, ej: Crear, Editar o Borrar
+Las queries son aquellas accionas que consultan el estado del sistema, Ej: Consulta / GET
+
+# Otros patrones
+- DI
+- Repository
+- Result
+- Mediator
+
 
