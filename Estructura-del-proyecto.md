@@ -20,7 +20,16 @@ Las queries son aquellas accionas que consultan el estado del sistema, Ej: Consu
 - Result
 - Mediator
 
-# Algunas consideraciones
+
+
+# Base de datos
+Para la persistencia de datos se opto por una base de datos relacional SQL con el motor PostgreSQL.
+Se utilizo Entity Framework para facilitar las queries y las migraciones.
+
+Se opto también por una solución de cacheo para mejorar la latencia de las consultas a los tweets.
+
+
+## Algunas consideraciones 
 Como dije inicialmente se redujo mucho lo que es la solucion real con la aplicacion, tal como la implementacion de un BUS que podría llegar a ser como RabbitMQ o Azure Service Bus o hasta SQS.
-También la implementación de Redis, que en este caso se utilizo Cache In Memomy para facilitar el desarrollo que corre en una sola instancia, y no multiple como se debería hacer.
+También la implementación de Redis, que en este caso se utilizo **In Memory Cache** para facilitar el desarrollo que corre en una sola instancia, y no multiple como se debería hacer.
 
