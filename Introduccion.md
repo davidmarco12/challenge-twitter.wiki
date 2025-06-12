@@ -17,5 +17,15 @@ En este diseño también contaremos con:
 - Bases de datos Relacionales
 - Base de datos para Cache( ej Redis)
 
+# Modelado
+Para esta solucion solamente contaremos con 3 Entidades.
+User - Entidad usuario
+UserFollow - La relacion que guarda cuando un usuario sigue a otro.
+Tweet - Entidad tweet
+
+![imagen](https://github.com/user-attachments/assets/35159a3e-d7e2-473b-b448-6e6fb69102bc)
+
+
+
 
 
