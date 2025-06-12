@@ -27,9 +27,17 @@ Para la persistencia de datos se opto por una base de datos relacional SQL con e
 Se utilizo Entity Framework para facilitar las queries y las migraciones.
 
 Se opto también por una solución de cacheo para mejorar la latencia de las consultas a los tweets.
+La técnica sera cache aside, donde primero consultare al cache si tiene data y poder devolverla sin consultar a la base de datos SQL.
 
 
 ## Algunas consideraciones 
 Como dije inicialmente se redujo mucho lo que es la solucion real con la aplicacion, tal como la implementacion de un BUS que podría llegar a ser como RabbitMQ o Azure Service Bus o hasta SQS.
 También la implementación de Redis, que en este caso se utilizo **In Memory Cache** para facilitar el desarrollo que corre en una sola instancia, y no multiple como se debería hacer.
+
+# Testing
+Para testing, se testearon las principales funcionalidades directamente desde el handler.
+Las herramientas usadas fueron:
+- NUnit
+- FluentAssertion
+
 
